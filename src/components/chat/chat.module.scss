@@ -1,0 +1,130 @@
+.chat__container{
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  .user{
+    width: 100%;
+    height: 60px;
+    background: white;
+    border-bottom: 1px solid #DBDDE1;
+    display: flex;
+    align-items: center;
+    .avatar{
+      padding-left: 8px;
+      position: relative;
+      .isOnline{
+        background: #20E070;
+        border: 2px solid white;
+        border-radius: 50px;
+        width: 10px;
+        height: 10px;
+        position: absolute;
+        top: 0;
+        right: 0;
+      }
+      img{
+        width: 40px;
+        height: 40px;
+        object-fit: cover;
+        border-radius: 50%;
+      }
+    }
+    .info{
+      margin-left: 18px;
+      h4, p{
+        margin: 0;
+      }
+
+      h4{
+        font-size: 16px;
+      }
+
+      p{
+        font-size: 14px;
+      }
+    }
+  }
+
+  .chat{
+    padding: 8px;
+    .message{
+      display: flex;
+      align-items: flex-end;
+      gap: 8px;
+
+      &#sender{
+        margin-left: auto;
+        flex-direction: row-reverse;
+        text-align: right;
+        .avatar{
+          display: none;
+        }
+
+        .text {
+          p{
+            background: #E0F0FF;
+            border-radius: 18px 18px 2px 18px;
+          }
+        }
+      }
+
+      .avatar{
+        img{
+          width: 36px;
+          height: 36px;
+          object-fit: cover;
+          border-radius: 50px;
+        }
+      }
+
+      .text{
+        p{
+          font-size: 14px;
+          margin: 0;
+          padding: 8px 16px;
+          background: #E9EAED;
+          border-radius: 18px 18px 18px 2px;
+        }
+        span{
+          font-size: 12px;
+          color: #747881;
+        }
+      }
+    }
+  }
+
+  form{
+    width: 75%;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    position: fixed;
+    bottom: 10px;
+    right: 0;
+    div{
+      width: 100%;
+      padding: 0 8px;
+      input{
+        width: 100%;
+        height: 40px;
+        border-radius: 50px;
+        padding: 0;
+        padding-left: 15px;
+        border: 1px solid #DBDDE1;
+        outline: none;
+      }
+    }
+    button{
+      width: 40px;
+      height: 40px;
+      border-radius: 500px;
+      border: 0;
+      background: #B4B7BB;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-left: 10px;
+      margin-right: 10px;
+    }
+  }
+}
